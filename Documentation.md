@@ -9,7 +9,7 @@ This program can be used without any program arguments, they simply allow custom
 - `-size N`
   - The size of the game board (always a square). Default `14`.
 - `-colors N`
-  - The amount of colors used for the game. Only values between `2` and `36` (inclusive) are allowed. Recommended values are between `4` and `8`. Default `6`.
+  - The amount of colors used for the game. Only values between `2` and `35` (inclusive) are allowed. Recommended values are between `4` and `8`. Default `6`.
 - `-startPos STR`
   - The starting position at the beginning of the game. Can be `ul` for upper left corner, `ur` for upper right corner, `ll` for lower left corner, `lr` for lower right corner and `m` for middle of the board. Default `ul`.
 
