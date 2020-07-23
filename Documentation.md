@@ -117,3 +117,12 @@ java -jar terminal-flood.jar -solveFromDataset 815 astar_iaf ul "/path/to/datase
 ```
 
 With the above commands you would either play or solve board number 815 from the given dataset with the starting position in the upper left (and use the `astar_iaf` strategy in case you try to solve the board).
+
+
+# Memory saving modes
+
+When trying to find solutions for game boards, you can turn on special memory saving modes with one of the following parameters:
+- `-lessMemory`
+  - This mode will trade some performance in exchange for less memory needed for the computation. This can be a net plus for performance in cases of heavy memory requirements where using this mode would result in less GC pauses or the ability to use more cores of your CPU. The quality of the solutions is not impaired by this mode.
+- `-lessMemoryQueueCutoff`
+  - The points given for `-lessMemory` also apply to this mode, but additionally, this mode will also limit the size of the queue used by A* by discarding elements whenever a certain cutoff limit is reached. The result is a clear upper bound in regards to the maximum memory needed to compute a solution, but it also means that the quality of the solution can be impaired by this mode. Don't use this mode together with `astar_a` when trying to find guaranteed optimal results.
